@@ -10,6 +10,7 @@ dependencies = ["pandas", "numpy"]
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov", "ruff", "mypy"]
+examples = ["yfinance", "matplotlib"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
