@@ -5,11 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "event-backtester"
 version = "0.1.0"
+description = "Event-driven backtesting engine with no-lookahead guarantees and realistic costs"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["pandas", "numpy"]
 
 [project.optional-dependencies]
-dev = ["pytest", "pytest-cov", "ruff", "mypy"]
+dev = ["pytest", "pytest-cov", "ruff", "mypy", "pandas-stubs"]
 examples = ["yfinance", "matplotlib"]
 
 [tool.setuptools.packages.find]
@@ -17,3 +19,15 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = [".venv", ".vs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
