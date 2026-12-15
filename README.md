@@ -1,6 +1,6 @@
 # event-backtester
 
-[![CI](https://github.com/YOUR-USERNAME/event-backtester/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/event-backtester/actions/workflows/ci.yml)
+[![CI](https://github.com/NikshayMungal/event-backtester-Quant-/actions/workflows/ci.yml/badge.svg)](https://github.com/NikshayMungal/event-backtester-Quant-/actions/workflows/ci.yml)
 
 An event-driven backtesting engine in Python. Components talk only through an
 event queue, lookahead is structurally impossible, and fills are simulated with
@@ -9,8 +9,8 @@ commission, spread, slippage and volume-based impact.
 ## Quickstart
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/event-backtester.git
-cd event-backtester
+git clone https://github.com/NikshayMungal/event-backtester-Quant-.git
+cd event-backtester-Quant-
 python -m venv .venv
 .venv\Scripts\Activate.ps1        # macOS/Linux: source .venv/bin/activate
 pip install -e ".[dev,examples]"
@@ -78,4 +78,9 @@ borrow costs, parameter-sweep runner, multi-asset cross-sectional strategies.
 
 ## Tested with
 
-Fill in from `pip list`: Python 3.x, pandas x.y.z, numpy x.y.z.
+Python 3.14.7 locally; CI runs Python 3.10, 3.11 and 3.12.
+Library versions: see the output of `pip list` (pandas, numpy).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
